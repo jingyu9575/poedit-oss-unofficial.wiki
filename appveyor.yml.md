@@ -6,7 +6,6 @@ configuration: Release
 install:
 - cmd: >-
     git submodule update --init --recursive
-
     nuget restore
 build:
   project: Poedit2.sln
@@ -14,7 +13,6 @@ build:
 after_build:
 - ps: >-
     mkdir dist
-
     copy Release\*.dll, Release\*.exe, Release\*.dat, Release\GettextTools, Release\Resources, Release\Translations, deps\icu4c\bin\*.dll dist -Recurse
 artifacts:
 - path: dist
