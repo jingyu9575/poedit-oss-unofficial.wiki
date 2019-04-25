@@ -21,6 +21,8 @@ artifacts:
   name: poedit-oss-unofficial
 deploy:
 - provider: GitHub
+  auth_token:
+    secure: _
   artifact: poedit-oss-unofficial
   force_update: true
 ```
